@@ -43,6 +43,9 @@ Sou estudante de Engenharia de Software e atualmente atuo como estagiária na Pr
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7F2E9?style=flat&logo=javascript&logoColor=C58F91)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F7F2E9?style=flat&logo=postgresql&logoColor=C58F91)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-F7F2E9?style=flat&logo=intellijidea&logoColor=C58F91)
+![Canva](https://img.shields.io/badge/Canva-F7F2E9?style=flat&logo=canva&logoColor=C58F91)
+![Word](https://img.shields.io/badge/Word-F7F2E9?style=flat&logo=microsoftword&logoColor=C58F91)
+![Excel](https://img.shields.io/badge/Excel-F7F2E9?style=flat&logo=microsoftexcel&logoColor=C58F91)
 </div>
 
 ---
