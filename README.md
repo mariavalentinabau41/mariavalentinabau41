@@ -6,10 +6,12 @@
 </p>
 
 [ᴇɴ]
-I am a Software Engineering student currently working as an intern at the Municipality of Nova Santa Rosa, Brazil. I am interested in Product Management, Product Design, UX/UI, and Software Development. I aim to expand my knowledge and experience by combining technology, creativity, and product thinking in the development of digital solutions. I am also open to exploring new fields, discovering different interests and possibilities, learning new skills, and embracing opportunities where I can grow, contribute, and make a meaningful impact. I believe every new experience is an opportunity for both personal and professional development.
+I am a Software Engineering student currently working as an intern at the Municipality of Nova Santa Rosa, Brazil. I am interested in Product Management, Product Design, UX/UI, and Software Development. I aim to expand my knowledge and experience by combining technology, creativity, and product thinking in the development of digital solutions.
+I am also open to exploring new fields, discovering different interests and possibilities, learning new skills, and embracing opportunities where I can grow, contribute, and make a meaningful impact. I believe every new experience is an opportunity for both personal and professional development.
 
 [ᴘᴛ-ʙʀ]
-Sou estudante de Engenharia de Software e atualmente atuo como estagiária na Prefeitura Municipal de Nova Santa Rosa. Tenho interesse nas áreas de Gestão de Produtos, Product Design, UX/UI e Desenvolvimento de Software. Busco ampliar meus conhecimentos e experiências, unindo tecnologia, criatividade e visão de produto no desenvolvimento de soluções digitais. Também estou sempre aberta a explorar novas áreas, descobrir diferentes interesses e possibilidades, desenvolver novas habilidades e abraçar oportunidades nas quais eu possa aprender, crescer e contribuir. Acredito que cada nova experiência é uma oportunidade de evolução pessoal e profissional.
+Sou estudante de Engenharia de Software e atualmente atuo como estagiária na Prefeitura Municipal de Nova Santa Rosa. Tenho interesse nas áreas de Gestão de Produtos, Product Design, UX/UI e Desenvolvimento de Software. Busco ampliar meus conhecimentos e experiências, unindo tecnologia, criatividade e visão de produto no desenvolvimento de soluções digitais. 
+Também estou sempre aberta a explorar novas áreas, descobrir diferentes interesses e possibilidades, desenvolver novas habilidades e abraçar oportunidades nas quais eu possa aprender, crescer e contribuir. Acredito que cada nova experiência é uma oportunidade de evolução pessoal e profissional.
 
 
 ---
