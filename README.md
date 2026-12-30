@@ -12,9 +12,18 @@ I am also open to exploring new fields, discovering different interests and poss
 [ᴘᴛ-ʙʀ]
 Sou estudante de Engenharia de Software e atualmente atuo como estagiária na Prefeitura Municipal de Nova Santa Rosa. Tenho interesse nas áreas de Gestão de Produtos, Product Design, UX/UI e Desenvolvimento de Software. Busco ampliar meus conhecimentos e experiências, unindo tecnologia, criatividade e visão de produto no desenvolvimento de soluções digitais. 
 Também estou sempre aberta a explorar novas áreas, descobrir diferentes interesses e possibilidades, desenvolver novas habilidades e abraçar oportunidades nas quais eu possa aprender, crescer e contribuir. Acredito que cada nova experiência é uma oportunidade de evolução pessoal e profissional.
-
-
 ---
+
+## Experience
+
+### Internship | Municipality of Nova Santa Rosa
+*Nova Santa Rosa, Paraná, Brazil*
+
+- Providing administrative support and assisting with daily operations.
+- Organizing documents, managing spreadsheets, and maintaining administrative records.
+- Assisting with public service and communication with local entrepreneurs.
+- Supporting activities related to entrepreneurship and business development.
+  
 
 ## Currently Learning
 
